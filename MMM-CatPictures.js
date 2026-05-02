@@ -69,6 +69,6 @@ Module.register("MMM-CatPictures", {
   },
 
   getStyles: function () {
-    return ["MMM-CatPictures.css"];
+    return [this.file("css/MMM-CatPictures.css")];
   },
 });
