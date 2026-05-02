@@ -1,0 +1,12 @@
+{
+  "name": "mmm-catpictures",
+  "version": "1.0.0",
+  "description": "A MagicMirror module that displays cat pictures from TheCatAPI.",
+  "main": "MMM-CatPictures.js",
+  "scripts": {},
+  "dependencies": {
+    "node-fetch": "^2.7.0"
+  },
+  "author": "",
+  "license": "MIT"
+}
