@@ -6,7 +6,7 @@ Ein MagicMirror-Modul, das in regelmäßigen Abständen ein zufälliges Katzenbi
 
 ```bash
 cd ~/MagicMirror/modules
-git clone https://github.com/DEIN-USERNAME/MMM-CatPictures.git
+git clone https://github.com/dieseIwieseI/MMM-CatPictures.git
 cd MMM-CatPictures
 npm install
 ```
